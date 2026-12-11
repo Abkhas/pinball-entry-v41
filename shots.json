@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover-spice-road.jpg", "query": "?shot=cover" },
+  { "name": "02-aim-spice-road.jpg", "query": "?shot=aim" },
+  { "name": "03-proof-spice-road.jpg", "query": "?shot=proof" },
+  { "name": "04-flood-spice-road.jpg", "query": "?shot=flood" }
+]
